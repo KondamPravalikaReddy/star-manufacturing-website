@@ -1,0 +1,8 @@
+.contact { max-width: 1280px; margin: 42px auto 0; padding: 16px 22px 13px; border-radius: 12px; background: #10283B; color: #fff; }
+.contact h2 { margin: 0 0 7px; font-size: 24px; line-height: 1.25; }
+.contact p { margin: 0 0 18px; color: #D6E2E8; font-size: 14px; line-height: 1.5; }
+.contact a { display: inline-flex; min-height: 38px; align-items: center; padding: 0 15px; border-radius: 8px; background: #F5B544; color: #10283B; font-size: 14px; font-weight: 700; text-decoration: none; }
+.contact a:hover { background: #E7A52C; }
+@media (min-width: 1320px) { .contact { padding-left: 22px; padding-right: 22px; } }
+@media (max-width: 900px) { .contact { margin: 44px 32px 0; padding: 17px 24px 44px; } .contact h2 { font-size: 24px; } }
+@media (max-width: 600px) { .contact { margin: 44px 20px 0; padding: 16px 24px 28px; } .contact h2 { font-size: 25px; } .contact p { margin-bottom: 14px; } .contact a { min-height: 40px; } }

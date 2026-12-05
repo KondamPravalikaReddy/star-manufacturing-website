@@ -1,0 +1,6 @@
+:global(*) { box-sizing: border-box; }
+:global(html) { scroll-behavior: smooth; }
+:global(body) { margin: 0; color: #17354A; background: #fff; font-family: Arial, Helvetica, sans-serif; font-size: 16px; }
+:global(a) { color: inherit; }
+:global(a:focus-visible), :global(button:focus-visible) { outline: 3px solid #F5B544; outline-offset: 4px; }
+.shell { width: 100%; overflow: clip; }
