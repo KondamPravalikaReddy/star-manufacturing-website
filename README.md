@@ -25,26 +25,44 @@ using React, HTML5, CSS3 and Vite.
 
 Clone the repository:
 
-npm install
+```npm install```
 
 ## Run locally
 
-npm run dev
+``npm run dev``
 
 ## Production Build
 
-npm run build
+`npm run build`
 
 ## Project Structure
 
-src/
-  components/
-    Header.jsx
-    Hero.jsx
-    Capabilities.jsx
-    Contact.jsx
-    Footer.jsx
-
-public/
-  assets/
-  enquiry.html
+```text
+star-manufacturing-website/
+│
+├── public/
+│   ├── assets/
+│   │   ├── logo.svg
+│   │   └── manufacturing.svg
+│   │
+│   └── enquiry.html
+│
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Capabilities.jsx
+│   │   ├── Contact.jsx
+│   │   └── Footer.jsx
+│   │
+│   ├── App.jsx
+│   └── App.module.css
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── .gitignore
+├── README.md
+├── TECHNICAL_SUMMARY.md
+├── QA_TEST_CASES.csv
+└── COMPLETION_NOTE.txt
