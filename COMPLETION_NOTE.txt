@@ -1,0 +1,25 @@
+STAR MANUFACTURING UNIT INDIA — COMPLETION NOTE Job ID:
+G3CFsDMsYlpsrygVJsFZ Assignment Ref:
+fbllmxDmTNP4DH7GKwdCriWz3bo1_G3CFsDMsYlpsrygVJsFZ
+
+Implemented: React/Vite landing page with Header, Hero, Capabilities,
+Contact and Footer components; CSS Modules; supplied brand artwork;
+responsive layout; mobile navigation; and the supplied enquiry guide
+page.
+
+Source repository:
+https://github.com/pravalikareddykondam/star-manufacturing-website
+
+Live deployment: https://star-manufacturing-website.vercel.app/
+
+Build verification: SUCCESSFUL — npm run build completed successfully
+and generated the Vite production output.
+
+Browser and viewport checks: - Visually checked at 375px, 768px and
+1440px. - Mobile navigation and page navigation links tested. - Enquiry
+guide page opened and checked. - 1024px viewport, full keyboard-only
+navigation and browser console checks have not been independently
+verified.
+
+QA_TEST_CASES.csv records the verified and outstanding checks. This note
+does not claim that untested checks have passed.

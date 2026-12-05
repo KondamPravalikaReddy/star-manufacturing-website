@@ -1,0 +1,13 @@
+Test_ID,Width_or_context,Action,Expected,Actual,Status,Evidence
+QA01,375,Inspect layout and scroll,Fluid reflow; no horizontal overflow; matches reference where supplied,Visually checked at 375px; layout appeared responsive.,PASS,Manual visual check; no screenshot evidence attached.
+QA02,768,Inspect layout and scroll,Fluid reflow; no horizontal overflow; matches reference where supplied,Visually checked at 768px; layout appeared responsive.,PASS,Manual visual check; no screenshot evidence attached.
+QA03,1024,Inspect layout and scroll,Fluid reflow; no horizontal overflow; matches reference where supplied,Not independently checked at 1024px.,NOT_RUN,
+QA04,1440,Inspect layout and scroll,Fluid reflow; no horizontal overflow; matches reference where supplied,Visually checked at 1440px; layout appeared correct.,PASS,Manual visual check; no screenshot evidence attached.
+QA05,Mobile,Toggle menu with keyboard,Accessible menu opens/closes and links reachable,User confirmed mobile menu and mobile interactions work.,PASS,User-confirmed functional check.
+QA06,All,Tab through controls,Visible focus and logical order,Keyboard-only tab order and focus behavior not independently checked.,NOT_RUN,
+QA07,All,"Click Home, logo, Capabilities, Contact, Back to top",Correct anchor targets,User confirmed navigation links work.,PASS,User-confirmed functional check.
+QA08,All,Open enquiry guide and return,Local page loads and returns to contact,Enquiry guide opened and displayed correctly; return navigation checked.,PASS,User-confirmed check.
+QA09,All,Inspect images,"Images load, alt text and correct aspect ratio",No separate image/alt-text audit recorded.,NOT_RUN,
+QA10,All,Inspect console,No errors,Browser console not independently inspected.,NOT_RUN,
+QA11,Production,npm run build and preview,Successful build and page loads,npm run build completed successfully; Vite production build generated.,PASS,Build output reported in the project workflow.
+QA12,Live,Open deployed URL and repeat link check,Page and destinations load,Vercel deployment is live; user opened the URL and confirmed site features work.,PASS,https://star-manufacturing-website.vercel.app/
