@@ -66,7 +66,7 @@ Vite production output is `dist/`. Deploy with Vercel/Netlify using
 -   Production build: successful; `npm run build` completed and
     generated the Vite production output.
 -   Source repository: created and populated:
-    https://github.com/pravalikareddykondam/star-manufacturing-website
+    https://github.com/KondamPravalikaReddy/star-manufacturing-website
 -   Live deployment: deployed on Vercel:
     https://star-manufacturing-website.vercel.app/
 -   Responsive layout: visually checked at 375px, 768px and 1440px.
